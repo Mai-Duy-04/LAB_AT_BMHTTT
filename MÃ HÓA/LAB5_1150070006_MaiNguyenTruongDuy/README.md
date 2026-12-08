@@ -1,1 +1,6 @@
-
+Họ Và Tên: Mai Nguyễn Trường Duy 
+Mã Số Sinh Viên: 1150070006 
+Lớp: 11_ĐH_TMĐT 
+Tên bài LAB: LAB_5_MAHOA 
+Nội dung đã thực hiện: Xây dựng chương trình bằng Java Swing trên NetBeans để thực hiện các thuật toán băm MD5, SHA-1, SHA-256 và SHA-512 đối với văn bản và tệp tin. Thực hiện lưu giá trị băm, kiểm tra tính toàn vẹn và phát hiện sự thay đổi nội dung tệp tin. Tạo chứng chỉ số X.509 tự ký bằng RSA 2048 bit và SHA256withRSA, xuất chứng chỉ dưới định dạng PEM. Xây dựng chức năng băm và xác minh mật khẩu bằng BCrypt, đăng ký và đăng nhập tài khoản. Ngoài ra, thiết kế menu chính, kết nối SQL Server và xây dựng các chức năng lưu trữ, tra cứu lịch sử.
+Kết quả thực hiện: Chương trình thực hiện được các chức năng băm văn bản và tệp tin bằng những thuật toán đã học. Kiểm tra được tính toàn vẹn của tệp tin trước và sau khi thay đổi nội dung, đồng thời đối chiếu giá trị băm bằng công cụ CertUtil trên Windows. Tạo và xuất chứng chỉ số X.509 thành công, kiểm tra được các thông tin của chứng chỉ. Xây dựng chức năng bảo mật mật khẩu bằng BCrypt và tích hợp cơ sở dữ liệu SQL Server. Qua bài thực hành, hiểu rõ hơn về nguyên lý hoạt động của hàm băm, chứng chỉ số và cách ứng dụng các thuật toán vào bảo mật dữ liệu và thông tin người dùng.
